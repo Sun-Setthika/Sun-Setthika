@@ -1,31 +1,14 @@
-# Hi there, I'm Setthika SUN 👋  
+# Hi there, I'm Setthika SUN 👋
 
-🔹 **AI Engineer | Software Engineer | Machine Learning Enthusiast**  
+**AI Engineer | Software Engineer | AI Agents & LLMs**
 
-💡 Specializing in:  
+I'm an AI engineer who enjoys solving problems and building things that people can actually use.
 
-✔️ Deep Learning
+My work focuses on AI agents, RAG systems, and LLM-powered applications. I enjoy understanding how things work, figuring out why they don't work as expected, and finding ways to make them better.
 
-✔️ Natural Langauage Processing (LLMs)  
+I'm particularly interested in making AI systems more reliable, practical, and useful beyond the initial prototype.
 
-✔️ Generative AI
+### 🌱 Currently Exploring
 
-✔️ Software Engineer
-
----
-I am a passionate tech with a strong interest in AI, data science, and software engineering. My experience spans both academic and industrial projects, including Web Development including a POS system, an online application registering platform, Optical Character Recognition on Khmer Characters (OCR), and Generative AI (Large Language Models). I am committed to leveraging technology to solve real-world problems and continuously expand my knowledge in the field. 👋
-
-<!--
-**Sun-Setthika/Sun-Setthika** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Building reliable AI agents and improving their evaluation.
+- Agent orchestration, tool calling, and MCP.
